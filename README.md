@@ -9,7 +9,7 @@ For example:
 
 `fallc 1000 56 1 1.72`
 
-...will result in:
+...will result in:  
 The time to fall is: 45 second(s).  
 The final velocity is: 23m/s.  
 Which is equivalent to: 82 kilometers per hour.  
