@@ -6,7 +6,9 @@ Altough it is (currently) fine-tuned for Earth's parameters it should be really 
 Order of argv parameters:
 `fallc [height] [mass] [drag coefficient] [frontal area]`
 For example:
+
 `fallc 1000 56 1 1.72`
+
 ...will result in:
 The time to fall is: 45 second(s)
 The final velocity is: 23m/s
