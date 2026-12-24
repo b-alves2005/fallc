@@ -16,5 +16,7 @@ Which is equivalent to: 82 kilometers per hour.
 Theoretical terminal velocity: 23 m/s.  
 
 # TODO
+- Add formulas for horizontal velocity computations
 - Currently you have to strictly position your arguments for correct results, this will be changed to flags.
 - With option flags, a simpler approach than modifying the source code in order to test different planetary parameters will be added, but still defaulting to earth.
+- Raylib frontend... maybe.
