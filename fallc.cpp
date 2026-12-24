@@ -28,7 +28,7 @@ int main(int argc, char** argv) {
     return 1;
     }
 
-    // TODO: make these work with flags intead of having the user corretly position argvs
+    // TODO: make these work with flags intead of having the user correctly position argvs
     double height{std::strtod(argv[1], 0)}; /* height is explicitly ground relative */
     double mass{std::strtod(argv[2], 0)};
     double drag_coefficient{std::strtod(argv[3], 0) };
@@ -48,14 +48,14 @@ int main(int argc, char** argv) {
 
     /***************************************************************************/
 
-    double weight_newtons{ mass * constants::gravity };
-    double quadratic_drag{ 0.5 * constants::air_density * drag_coefficient * frontal_area_square_meters };
-    double terminal_velocity{ std::sqrt((weight_newtons) / quadratic_drag) };
+    const double weight_newtons{ mass * constants::gravity };
+    const double quadratic_drag{ 0.5 * constants::air_density * drag_coefficient * frontal_area_square_meters };
+    const double terminal_velocity{ std::sqrt((weight_newtons) / quadratic_drag) };
 
     /***************************************************************************/
     
     double time_elapsed{};
-    double time_step{0.01};
+    double time_step{ 0.01 };
     double current_velocity{};
     double drag_force_newtons{};
     double resulting_force_newtons{};
@@ -72,10 +72,10 @@ int main(int argc, char** argv) {
     
     /***************************************************************************/
 
-    std::cout << "The time to fall is: " << std::round(time_elapsed) << " second(s)" << '\n';
-    std::cout << "The final velocity is: " << std::round(current_velocity) << "m/s" << '\n';
+    std::cout << "The time to fall is: " << std::round(time_elapsed) << " second(s)\n";
+    std::cout << "The final velocity is: " << std::round(current_velocity) << "m/s\n";
     std::cout << "Which is equivalent to: " 
-    << std::round(current_velocity * constants::kmph_convert) << " kilometers per hour." << '\n';
+    << std::round(current_velocity * constants::kmph_convert) << " kilometers per hour.\n";
     std::cout << "Theoretical terminal velocity: " << std::round(terminal_velocity) << " m/s\n";
     
     return 0;
