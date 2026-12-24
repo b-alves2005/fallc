@@ -1,5 +1,6 @@
 #include <cmath>
 #include <cstdlib>
+#include <iomanip>
 #include <iostream>
 
 /*
@@ -71,12 +72,17 @@ int main(int argc, char** argv) {
     }
     
     /***************************************************************************/
+    std::cout << std::left;
 
-    std::cout << "The time to fall is: " << std::round(time_elapsed) << " second(s)\n";
-    std::cout << "The final velocity is: " << std::round(current_velocity) << "m/s\n";
-    std::cout << "Which is equivalent to: " 
-    << std::round(current_velocity * constants::kmph_convert) << " kilometers per hour.\n";
-    std::cout << "Theoretical terminal velocity: " << std::round(terminal_velocity) << " m/s\n";
+    std::cout << std::setw(35) << "The time to fall is: " 
+        << std::round(time_elapsed) << " second(s)\n";
+    std::cout << std::setw(35) << "The final velocity is: " 
+        << std::round(current_velocity) << " meters per second\n";
+    std::cout << std::setw(35) << "Which is equivalent to: " 
+        << std::round(current_velocity * constants::kmph_convert) 
+        << " kilometers per hour\n";
+    std::cout << std::setw(35) << "Theoretical terminal velocity: " 
+        << std::round(terminal_velocity) << " meters per second\n";
     
     return 0;
 }
